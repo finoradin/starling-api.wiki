@@ -1,6 +1,9 @@
 **About:** The call for storing files in Filecoin via Starling
+
 **Path:** /api/store
+
 **Input:** path to file or folder
+
 **Returns:**
 | dealID | Identifier assigned by Filecoin to refer to the deal made between you and a Filecoin storage miner for the given file. |
 | name | The filename of the digital object you have asked to store |
@@ -9,9 +12,11 @@
 `POST /api/store`
 
 **Request Body:**
-``` {
+```
+{
 	"dataPath":"/Users/jadtermsani/Desktop/GitRepos/starling-api/lib/routers/"
-}```
+}
+```
 
 **Response:**
 ```{

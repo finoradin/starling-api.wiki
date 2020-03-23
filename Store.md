@@ -6,7 +6,6 @@
 
 **Returns:**
 
-| First Header  | Second Header |
 | ------------- | ------------- |
 | dealID  | Identifier assigned by Filecoin to refer to the deal made between you and a Filecoin storage miner for the given file.  |
 | name  | The filename of the digital object you have asked to store  |

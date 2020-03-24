@@ -5,3 +5,13 @@
 **There are six basic actions** that can be conducted via the Starling API, which are essentially identical to what can be done via the [command line interface](https://starlingstorage.io/commands.html). These are described below, including examples of expected output.
 
 [Store](https://github.com/smalldata-industries/starling-api/wiki/Store)
+
+[Get](https://github.com/smalldata-industries/starling-api/wiki/Get)
+
+[Job Status](https://github.com/smalldata-industries/starling-api/wiki/Job-Status)
+
+[Monitor](https://github.com/smalldata-industries/starling-api/wiki/Monitor)
+
+[List](https://github.com/smalldata-industries/starling-api/wiki/List)
+
+[Verify](https://github.com/smalldata-industries/starling-api/wiki/Verify)

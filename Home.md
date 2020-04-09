@@ -113,7 +113,7 @@
 | activeJobs - active - STATE  | The stage in which the file is in the storage process (possible values are upload, sync, seal)  |
 | activeJobs - active - COPY_NUMBER  | Starling provide users with the ability to store multiple redundant copies with different storage miners  |
 
-# Monitor API Example
+## Monitor API Example
 
 `GET /api/monitor`
 

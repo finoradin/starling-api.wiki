@@ -69,7 +69,15 @@
 
 **Returns:** tk
 
-[Job Status](https://github.com/smalldata-industries/starling-api/wiki/Job-Status)
+# Job Status
+
+**About:** The call for checking on the status of a previously made request to store or download a file
+
+**Path:** /api/jobStatus
+
+**Input:** jobID
+
+**Returns:** tk
 
 [Monitor](https://github.com/smalldata-industries/starling-api/wiki/Monitor)
 

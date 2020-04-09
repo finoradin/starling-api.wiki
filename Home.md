@@ -6,7 +6,14 @@
 
 [Store](https://github.com/smalldata-industries/starling-api/wiki/Store)
 
-[Get](https://github.com/smalldata-industries/starling-api/wiki/Get)
+# Get
+**About:** The call for downloading a file that you have previously stored
+
+**Path:** /api/get
+
+**Input:** minerID and contentID
+
+**Returns:** tk
 
 [Job Status](https://github.com/smalldata-industries/starling-api/wiki/Job-Status)
 
